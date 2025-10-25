@@ -1,0 +1,62 @@
+# 📉 EUR/USD Daily FVG (Fair Value Gap) Trading Strategy
+
+This repository outlines a trading strategy based on the **Fair Value Gap (FVG)** concept, also known as **Imbalance** or **Inefficiency**, primarily utilized on the daily charts for the EUR/USD currency pair.
+
+***
+
+## 🎯 Core Concept
+
+The strategy focuses on leveraging **market inefficiencies** (FVG) created by large players (Smart Money Concept - SMC) as key areas for trade entry or profit targeting.
+
+* **FVG** — is the price range between the low of the first candle and the high of the third candle (or vice versa), where the middle (second) candle is entirely separated from them.
+
+## 🛠️ Setup and Timeframes
+
+| Setting | Value | Purpose |
+| :--- | :--- | :--- |
+| **Asset** | EUR/USD | Focus on a highly liquid currency pair. |
+| **Analysis Timeframe** | 1H (Hourly) or 4H (4 Hours) | Defining the overall trend and key FVG zones. |
+| **Entry Timeframe** | 5M (5 Minutes) or 15M (15 Minutes) | Precise entry after confirmation. |
+| **Key Sessions** | London and New York | Periods of maximum volatility and volume. |
+
+***
+
+## 💡 Entry Rules (Example for Buy - LONG)
+
+### 1. Determining the Bias
+1.  Identify an overall **Uptrend** on the 1H/4H chart (e.g., using market structure: Higher Highs/Higher Lows).
+2.  Identify a key **Demand Zone** or **POI (Point of Interest)**.
+
+### 2. FVG Identification
+1.  Find a clear **Bullish FVG** on the 1H/4H chart, located near the demand zone or in the direction of the trend.
+2.  This FVG acts as a magnet, where the price is likely to return for "Mitigation" before continuing the move.
+
+### 3. Entry
+1.  Wait for the price to return and **enter** the defined FVG zone.
+2.  Switch to a lower timeframe (5M/15M) and wait for a **reversal confirmation** (e.g., a "Change of Character" or a clean bounce off the lower boundary of the FVG).
+3.  **Entry:** Place a buy order upon confirmation.
+
+### 4. Risk Management
+1.  **Stop-Loss (SL):** Place the SL slightly below the outer edge of the FVG or the key Swing Low that initiated the move.
+2.  **Take-Profit (TP):**
+    * **TP1:** At the nearest significant high (Swing High).
+    * **TP2:** At the next key **Supply Zone** or the subsequent **Opposite FVG** (Bearish FVG).
+3.  **Risk/Reward Ratio (RR):** Aim for at least **1:2** or **1:3**.
+
+***
+
+## 🔴 Entry Rules (Example for Sell - SHORT)
+
+*Mirror opposite of the LONG rules:*
+
+1.  **Bias:** Downtrend (Lower Highs/Lower Lows).
+2.  **FVG:** Bearish FVG within a Supply Zone.
+3.  **Entry:** Price enters the Bearish FVG, reversal confirmation on 5M/15M.
+4.  **SL:** Slightly above the FVG or the key high.
+5.  **TP:** At the nearest significant low or the next FVG.
+
+***
+
+## ⚠️ Disclaimer
+
+**Trading in financial markets carries a high level of risk. This strategy does not guarantee profits. Always backtest the strategy on a demo account before using real funds.**
